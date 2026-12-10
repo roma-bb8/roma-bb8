@@ -16,7 +16,7 @@ on [my blog 📝](https://www.baranenko.capital/blog/?utm_source=github&utm_medi
 - 🎵 Tiktok: [roma_bb8_](https://www.tiktok.com/@roma_bb8_)
 - 📸 Instagram: [roma_bb8](https://www.instagram.com/roma_bb8/)
 - ✈️ Telegram: [BARANENKO Capital | Global](https://t.me/baranenko_capital) · [Україна](https://t.me/baranenko_capital_uk)
-- 🦊 GitLab: [roma-bb8](https://gitlab.com/roma-bb8)
+- 🦊 GitLab: [romanbcap](https://gitlab.com/romanbcap)
 - 🐙 GitHub: [roma-bb8](https://github.com/roma-bb8)
 - 🏷️ Also known as `romanbcap`: that's how you may know me across platforms
 
