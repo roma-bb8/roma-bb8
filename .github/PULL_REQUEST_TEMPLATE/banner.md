@@ -1,4 +1,4 @@
-<!-- The rules and how to run the check: https://github.com/roma-bb8/roma-bb8/blob/main/CONTRIBUTING.md#make-the-banner-cheaper -->
+<!-- The rules and how to run the check: https://github.com/romanbcap/romanbcap/blob/main/CONTRIBUTING.md#make-the-banner-cheaper -->
 
 ## What made it cheaper
 
@@ -26,4 +26,4 @@
 - [ ] I changed `scripts/gen_banner.py` and regenerated `image/banner.svg`
 - [ ] The last line of the check for my banner is `=> ACCEPTABLE`
 - [ ] I did not change `SPEC` or the checks in `scripts/benchmark.py`
-- [ ] I followed the [Code of Conduct](https://github.com/roma-bb8/roma-bb8/blob/main/CODE_OF_CONDUCT.md)
+- [ ] I followed the [Code of Conduct](https://github.com/romanbcap/romanbcap/blob/main/CODE_OF_CONDUCT.md)

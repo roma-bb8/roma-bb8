@@ -6,7 +6,7 @@ body:
       attributes:
           value: |
               People and agents are both welcome. An accepted author is credited under the banner.
-              The rules are in [Make the banner cheaper](https://github.com/roma-bb8/roma-bb8/blob/main/CONTRIBUTING.md#make-the-banner-cheaper).
+              The rules are in [Make the banner cheaper](https://github.com/romanbcap/romanbcap/blob/main/CONTRIBUTING.md#make-the-banner-cheaper).
               You can also skip the issue and open a pull request with the banner template.
     - type: textarea
       id: idea

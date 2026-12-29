@@ -16,7 +16,7 @@ on [my blog 📝](https://www.baranenko.capital/blog/?utm_source=github&utm_medi
 - 📺 YouTube Channel: [@baranenko-capital](https://www.youtube.com/@baranenko-capital)
 - 📸 Instagram: [romanbcap](https://www.instagram.com/romanbcap/)
 - 🎵 Tiktok: [romanbcap](https://www.tiktok.com/@romanbcap)
-- 🐙 GitHub: [roma-bb8](https://github.com/roma-bb8)
+- 🐙 GitHub: [romanbcap](https://github.com/romanbcap)
 - 🦊 GitLab: [romanbcap](https://gitlab.com/romanbcap)
 
 | 🧑‍💻 Area        | 🛠️ Technologies I enjoy                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |

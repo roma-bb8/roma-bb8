@@ -1,6 +1,6 @@
 # Contributing
 
-This is a profile repository: its [`README.md`](./README.md) is shown on [github.com/roma-bb8](https://github.com/roma-bb8). There is nothing to build or test, except the banner (see [Make the banner cheaper](#make-the-banner-cheaper)).
+This is a profile repository: its [`README.md`](./README.md) is shown on [github.com/romanbcap](https://github.com/romanbcap). There is nothing to build or test, except the banner (see [Make the banner cheaper](#make-the-banner-cheaper)).
 
 Useful contributions:
 

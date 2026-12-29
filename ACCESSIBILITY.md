@@ -2,7 +2,7 @@
 
 We want everyone, including people with disabilities and people who use assistive technology, to be able to read this profile and to contribute to it.
 
-This repository contains only documentation: the profile [`README.md`](./README.md) shown on [github.com/roma-bb8](https://github.com/roma-bb8). This document explains what we aim for, what we know is not perfect yet, and how to tell us about a barrier.
+This repository contains only documentation: the profile [`README.md`](./README.md) shown on [github.com/romanbcap](https://github.com/romanbcap). This document explains what we aim for, what we know is not perfect yet, and how to tell us about a barrier.
 
 ## Priorities
 
@@ -43,7 +43,7 @@ If you run into a barrier, please tell us. We treat accessibility reports as exp
    - Your operating system, browser, and assistive technology.
    - A screenshot or recording, only if you are comfortable sharing one.
 
-You do not need to share a diagnosis or any personal information. If you prefer not to use GitHub issues, use the contact options on the [@roma-bb8](https://github.com/roma-bb8) profile.
+You do not need to share a diagnosis or any personal information. If you prefer not to use GitHub issues, use the contact options on the [@romanbcap](https://github.com/romanbcap) profile.
 
 ### How we respond
 
