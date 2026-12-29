@@ -14,8 +14,8 @@ on [my blog 📝](https://www.baranenko.capital/blog/?utm_source=github&utm_medi
 - 🌐 Website: [www.baranenko.capital](https://www.baranenko.capital/?utm_source=github&utm_medium=referral&utm_campaign=profile-readme)
 - ✈️ Telegram Channel: [Україна](https://t.me/baranenko_capital_uk) · [English](https://t.me/baranenko_capital)
 - 📺 YouTube Channel: [@baranenko-capital](https://www.youtube.com/@baranenko-capital)
-- 📸 Instagram: [roma_bb8](https://www.instagram.com/roma_bb8/)
-- 🎵 Tiktok: [roma_bb8_](https://www.tiktok.com/@roma_bb8_)
+- 📸 Instagram: [romanbcap](https://www.instagram.com/romanbcap/)
+- 🎵 Tiktok: [romanbcap](https://www.tiktok.com/@romanbcap)
 - 🐙 GitHub: [roma-bb8](https://github.com/roma-bb8)
 - 🦊 GitLab: [romanbcap](https://gitlab.com/romanbcap)
 
